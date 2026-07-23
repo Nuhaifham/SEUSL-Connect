@@ -1,0 +1,5 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "appService.preDeployTask": "package:seusl-connect",
+    "appService.deploySubpath": "target/seusl-connect-1.0.0.jar"
+}
